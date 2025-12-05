@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Scoops & Smiles - Premium Ice Cream Shop</title>
+    <link rel="stylesheet" href="STYLE.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+    <div class="hero-background">
+        <div class="overlay"></div>
+    </div>
+    
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo" href="#top">
+                <i class="fas fa-ice-cream"></i>
+                <h1>Scoops & Smiles</h1>
+            </a>
+
+            <nav class="main-nav">
+                <a class="nav-link" href="#menu">Menu</a>
+                <a class="nav-link" href="#specials">Specials</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#contact">Contact</a>
+
+                <a class="nav-btn cart-btn" href="#cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Discover the Creamiest Moments of Life</h2>
+                <p>Small-batch, artisan ice cream made daily with real fruits, rich cream, and premium ingredients.
+                Pick a flavor, choose toppings, and taste the magic.</p>
+                <div class="hero-ctas">
+                    <a class="btn btn-primary" href="#menu">Explore Menu</a>
+                    <a class="btn btn-ghost" href="#specials">Today's Specials</a>
+                </div>
+            </div>
+            <div class="hero-images">
+                <img src="IMAGES/herooo.jpg" alt="Assorted scoops" class="hero-main" />
+                <!-- Removed vanilla, chocolate, and strawberry images -->
+            </div>
+        </section>
+
+        <!-- MENU & CATEGORIES -->
+        <section id="menu" class="menu-section">
+            <div class="section-header">
+                <h2>Our Signature Flavors</h2>
+                <p>From classic favorites to rich premium scoops — find your perfect match.</p>
+            </div>
+
+            <div class="menu-categories" id="category-bar">
+                <a class="category-btn active" href="#menu">All</a>
+                <a class="category-btn" href="#menu">Classic</a>
+                <a class="category-btn" href="#menu">Fruit</a>
+                <a class="category-btn" href="#menu">Premium</a>
+                <a class="category-btn" href="#menu">Vegan</a>
+                <a class="category-btn" href="#menu">Toppings</a>
+            </div>
+
+            <div class="icecream-grid">
+                <article class="icecream-item">
+                    <span class="flavor-badge">CLASSIC</span>
+                    <span class="price-tag">₹80</span>
+                    <img src="IMAGES/chocolate.jpg" alt="Chocolate Dream" />
+                    <div class="item-details">
+                        <h3>Chocolate Dream</h3>
+                        <p class="item-desc">Rich cocoa, velvety scoop.</p>
+                        <a class="add-btn" href="#contact">Order Now</a>
+                    </div>
+                </article>
+
+                <article class="icecream-item">
+                    <span class="flavor-badge">CLASSIC</span>
+                    <span class="price-tag">₹70</span>
+                    <img src="IMAGES/Vanilla Ice Cream.jpg" alt="Vanilla Bean" />
+                    <div class="item-details">
+                        <h3>Vanilla Bean</h3>
+                        <p class="item-desc">Real vanilla seeds.</p>
+                        <a class="add-btn" href="#contact">Order Now</a>
+                    </div>
+                </article>
+
+                <article class="icecream-item">
+                    <span class="flavor-badge">FRUIT</span>
+                    <span class="price-tag">₹90</span>
+                    <img src="IMAGES/Strawberry Ice Cream.jpg" alt="Strawberry Bliss" />
+                    <div class="item-details">
+                        <h3>Strawberry Bliss</h3>
+                        <p class="item-desc">Fresh strawberry purée.</p>
+                        <a class="add-btn" href="#contact">Order Now</a>
+                    </div>
+                </article>
+
+                <article class="icecream-item">
+                    <span class="flavor-badge">FRUIT</span>
+                    <span class="price-tag">₹85</span>
+                    <img src="IMAGES/Mango Ice Cream.jpg" alt="Mango Tango" />
+                    <div class="item-details">
+                        <h3>Mango Tango</h3>
+                        <p class="item-desc">Sunny Alphonso mango.</p>
+                        <a class="add-btn" href="#contact">Order Now</a>
+                    </div>
+                </article>
+
+                <article class="icecream-item">
+                    <span class="flavor-badge">PREMIUM</span>
+                    <span class="price-tag">₹110</span>
+                    <img src="IMAGES/Salted Caramel Swirl Ice Cream.jpg" alt="Salted Caramel" />
+                    <div class="item-details">
+                        <h3>Salted Caramel</h3>
+                        <p class="item-desc">Buttery caramel with sea salt.</p>
+                        <a class="add-btn" href="#contact">Order Now</a>
+                    </div>
+                </article>
+
+                <article class="icecream-item">
+                    <span class="flavor-badge">VEGAN</span>
+                    <span class="price-tag">₹95</span>
+                    <img src="IMAGES/coconut (2).jpg" alt="Vegan Coconut" />
+                    <div class="item-details">
+                        <h3>Vegan Coconut</h3>
+                        <p class="item-desc">Creamy coconut milk base.</p>
+                        <a class="add-btn" href="#contact">Order Now</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SPECIAL OFFERS -->
+        <section id="specials" class="special-offers">
+            <div class="section-header">
+                <h2>Special Offers</h2>
+                <p>Limited-time delights and bundle deals</p>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <img src="IMAGES/scoop.jpg" alt="Two scoops offer" style="width:100%; border-radius:12px; margin-bottom:10px;">
+                    <h3>2 Scoops + Toppings — ₹129</h3>
+                    <p>Mix & match any two scoops and three toppings at a sweet price.</p>
+                    <a class="btn btn-primary" href="#contact">Grab Offer</a>
+                </div>
+                <div class="offer-card">
+                    <img src="IMAGES/family pack.jpg" alt="six scoops offer" style="width:100%; border-radius:12px; margin-bottom:10px;">
+                    <h3>Family Pack — ₹399</h3>
+                    <p>Six scoops + four toppings + free sprinkles.Happiness for everyone!</p>
+                    <a class="btn btn-primary" href="#contact">Order Now</a>
+                </div>
+                <div class="offer-card">
+                    <img src="IMAGES/vegan.jpg" alt="vegan scoops offer" style="width:100%; border-radius:12px; margin-bottom:10px;">
+                    <h3>Vegan Delight — 10% off</h3>
+                    <p>All vegan flavors are freshly churned and discounted today.</p>
+                    <a class="btn btn-primary" href="#contact">See Vegan</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CART (static) -->
+        <section id="cart" class="cart-section">
+            <div class="section-header">
+                <h2>Your Cart</h2>
+                <p>This demo is static — to order, contact us below.</p>
+            </div>
+
+            <div class="cart-container">
+                <div class="cart-items">
+                    <p style="padding:12px;color:#666">Example: Chocolate Dream × 2 — ₹160</p>
+                    <p style="padding:12px;color:#666">Example: Sprinkles × 1 — ₹20</p>
+                </div>
+
+                <aside class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>₹180</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span>FREE</span>
+                    </div>
+                    <hr/>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span>₹180</span>
+                    </div>
+                    <a class="checkout-btn" href="#contact">Proceed to Order</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <h2>About Scoops & Smiles</h2>
+                <p>Ice cream that feels like joy — made fresh every single day.</p>
+            </div>
+            <div class="about-grid">
+               <div>
+                    <h3>Crafted Daily</h3>
+                    <p>Every scoop begins with fresh cream, real fruits, and artisan techniques.</p>
+                </div>
+                <div>
+                    <h3>Local & Sustainable</h3>
+                    <p>We partner with local farms and use eco-friendly packaging.</p>
+                </div>
+                <div>
+                    <h3>Custom Orders</h3>
+                    <p>From birthday tubs to party boxes — we make celebrations sweeter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2>Contact & Locations</h2>
+                <p>We'd love to hear from you</p>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <p><i class="fas fa-phone"></i> +91 1234567890</p>
+                    <p><i class="fas fa-envelope"></i> hello@scoopsandsmiles.com</p>
+                </div>
+                <div>
+                    <p><strong>Main Shop:</strong> 12 Cream Lane, Foodtown</p>
+                    <p><strong>Hours:</strong> Mon–Sun 10:00–23:00</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Follow</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Sign up for offers and new flavors — coming soon.</p>
+            </div>
+            <div class="footer-section">
+                <h3>© 2025 Scoops & Smiles</h3>
+                <p>All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
